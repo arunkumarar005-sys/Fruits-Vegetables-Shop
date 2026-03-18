@@ -1,0 +1,538 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PLUCKK</title>
+  </head>
+  <link rel="icon" type="image/png" href="Assests/images/e-5.jpg" />
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap"
+    rel="stylesheet"
+  />
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+  />
+
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  <style>
+    html,
+    body {
+      width: 100%;
+      overflow-x: hidden;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+    body {
+      overflow-x: hidden;
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Verdana, Geneva, Tahoma, sans-serif;
+    }
+
+    .custom-section {
+      padding: 20px 0;
+      background-color: antiquewhite;
+    }
+
+    .section-title {
+      font-size: 2rem;
+    }
+
+    .custom-img {
+      width: 200px;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+    .hero {
+      width: 100%;
+    }
+
+    .promise-section {
+      padding: 30px 0;
+    }
+
+    .promise-title {
+      font-weight: 700;
+    }
+
+    .promise-sub {
+      color: #666;
+    }
+
+    .promise-card {
+      position: relative;
+      border-radius: 15px;
+      overflow: hidden;
+    }
+
+    .promise-card img {
+      width: 100%;
+      height: 350px;
+      object-fit: cover;
+    }
+
+    .category-title {
+      font-weight: 700;
+      color: #8a1d4a;
+    }
+
+    .category-scroll {
+      display: flex;
+      gap: 20px;
+      overflow-x: auto;
+      padding-bottom: 10px;
+    }
+
+    .category-scroll::-webkit-scrollbar {
+      display: none;
+    }
+
+    .cat-item {
+      text-align: center;
+      min-width: 100px;
+    }
+
+    .cat-item img {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #eee;
+      transition: 0.3s;
+    }
+
+    .cat-item img:hover {
+      transform: scale(1.1);
+    }
+
+    .cat-item p {
+      margin-top: 8px;
+      font-size: 14px;
+    }
+
+    .product-section {
+      padding: 30px 0;
+    }
+
+    .product-title {
+      font-weight: 700;
+      color: #1e2a5a;
+    }
+
+    .view-btn {
+      text-decoration: none;
+      font-weight: 600;
+      color: #0d6efd;
+      transition: 0.3s;
+    }
+
+    .view-btn:hover {
+      text-decoration: underline;
+    }
+
+    .product-card {
+      background: #f9efef;
+      padding: 15px;
+      border-radius: 12px;
+      transition: 0.3s;
+      text-align: center;
+      height: 100%;
+    }
+
+    .product-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    }
+
+    .product-card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+
+    .product-card h6 {
+      margin: 10px 0 5px;
+      font-weight: 600;
+    }
+
+    .price {
+      color: #28a745;
+      font-weight: 600;
+    }
+
+    .add-btn {
+      display: block;
+      width: 100%;
+      padding: 8px;
+      border-radius: 8px;
+      background: green;
+      color: #fff;
+      text-decoration: none;
+      margin-top: 8px;
+      transition: 0.3s;
+    }
+
+    .add-btn:hover {
+      background: darkgreen;
+    }
+
+    .view-btn {
+      text-decoration: none;
+      font-weight: 600;
+      color: #0d6efd;
+    }
+
+    .view-btn:hover {
+      text-decoration: underline;
+    }
+
+    .pluckk-footer {
+      background: #5a8a72;
+      color: #fff;
+      padding: 60px 0;
+    }
+
+    .logo {
+      font-size: 40px;
+      font-weight: 700;
+      margin-bottom: 15px;
+    }
+
+    .footer-title {
+      font-weight: 600;
+      margin-bottom: 15px;
+    }
+
+    .footer-text {
+      font-size: 14px;
+      line-height: 1.6;
+      color: #e0e0e0;
+    }
+
+    .footer-links {
+      list-style: none;
+      padding: 0;
+    }
+
+    .footer-links li {
+      margin-bottom: 8px;
+    }
+
+    .footer-links a {
+      text-decoration: none;
+      color: #e0e0e0;
+      font-size: 14px;
+      transition: 0.3s;
+    }
+
+    .footer-links a:hover {
+      color: #fff;
+    }
+
+    .pluckk-footer p {
+      font-size: 14px;
+      color: #e0e0e0;
+      margin-bottom: 6px;
+    }
+
+    .pluckk-footer i {
+      margin-right: 8px;
+    }
+  </style>
+
+  <body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">PLUCKK</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="index.html"
+                >Home</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="products.html">Products</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="cart.html">Cart</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="login.html">Login</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <img
+      src="Assests/images/hero.png"
+      class="img-fluid hero"
+      data-aos="fade-up"
+      alt="hero-section"
+    />
+
+    <section class="custom-section d-flex align-items-center">
+      <div class="container text-center">
+        <h6 class="section-title mb-5 mt-2" data-aos="fade-right">
+          Cities We Serve
+        </h6>
+
+        <div class="row justify-content-center">
+          <div class="col-md-4 mb-3" data-aos="fade-up">
+            <img
+              src="Assests/images/city-banglore.jpg"
+              class="img-fluid custom-img"
+            />
+            <h5 class="img-title mt-2">Bangalore</h5>
+          </div>
+          <div class="col-md-4 mb-3" data-aos="fade-up">
+            <img
+              src="Assests/images/city-delhi.jpg"
+              class="img-fluid custom-img"
+            />
+            <h5 class="img-title mt-2">Delhi</h5>
+          </div>
+          <div class="col-md-4 mb-3" data-aos="fade-up">
+            <img
+              src="Assests/images/city-mumbai.jpg"
+              class="img-fluid custom-img"
+            />
+            <h5 class="img-title mt-2">Mumbai</h5>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div
+      id="carouselExampleSlidesOnly"
+      class="carousel slide"
+      data-bs-ride="carousel"
+    >
+      <div class="carousel-inner">
+        <div class="carousel-item active" data-bs-interval="2000">
+          <img src="Assests/images/c-1.jpg" class="d-block w-100" alt="c-1" />
+        </div>
+        <div class="carousel-item" data-bs-interval="2000">
+          <img src="Assests/images/c-2.jpg" class="d-block w-100" alt="c-2" />
+        </div>
+      </div>
+    </div>
+
+    <section class="promise-section">
+      <div class="container">
+        <h2 class="promise-title" data-aos="fade-right">Our Pluckk Promise</h2>
+        <p class="promise-sub" data-aos="fade-right">
+          How we deliver only the best to you
+        </p>
+
+        <div class="row g-4 mt-3 justify-content-center">
+          <div class="col-lg-3 col-md-6">
+            <div class="promise-card" data-aos="fade-up">
+              <img src="Assests/images/o-1.jpg" alt="" />
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6">
+            <div class="promise-card" data-aos="fade-up">
+              <img src="Assests/images/o-2.jpg" alt="" />
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6">
+            <div class="promise-card" data-aos="fade-up">
+              <img src="Assests/images/o-3.jpg" alt="" />
+            </div>
+          </div>
+        </div>
+
+        <h2 class="category-title mt-5 text-center" data-aos="zoom-in">
+          Explore by Category
+        </h2>
+
+        <div class="category-scroll mt-4 justify-content-center">
+          <div class="cat-item" data-aos="flip-left">
+            <img src="Assests/images/e-1.jpg" />
+            <p>Fruits</p>
+          </div>
+
+          <div class="cat-item" data-aos="flip-left">
+            <img src="Assests/images/e-2.jpg" />
+            <p>Veggies</p>
+          </div>
+
+          <div class="cat-item" data-aos="flip-left">
+            <img src="Assests/images/e-3.jpg" />
+            <p>Cuts & Mixes</p>
+          </div>
+
+          <div class="cat-item" data-aos="flip-left">
+            <img src="Assests/images/e-4.jpg" />
+            <p>Salads</p>
+          </div>
+
+          <div class="cat-item" data-aos="flip-left">
+            <img src="Assests/images/e-5.jpg" />
+            <p>Organics</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="product-section">
+      <div class="container">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+          <h3 class="product-title" data-aos="fade-right">Popular Products</h3>
+          <a href="products.html" class="view-btn" data-aos="fade-left"
+            >View All</a
+          >
+        </div>
+
+        <div class="row g-4">
+          <div class="col-lg-3 col-md-6" data-aos="fade-up">
+            <div class="product-card">
+              <img src="Assests/images/p-1.jpg" alt="" />
+              <h6>Dragon Fruit (Imported)</h6>
+              <p class="price">₹87</p>
+              <a href="cart.html" class="add-btn">Add</a>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6" data-aos="fade-up">
+            <div class="product-card">
+              <img src="Assests/images/p-2.jpg" alt="" />
+              <h6>Cut Dragon Fruit</h6>
+              <p class="price">₹141</p>
+              <a href="cart.html" class="add-btn">Add</a>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6" data-aos="fade-up">
+            <div class="product-card">
+              <img src="Assests/images/p-3.jpg" alt="" />
+              <h6>Blueberry Premium</h6>
+              <p class="price">₹222</p>
+              <a href="cart.html" class="add-btn">Add</a>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6" data-aos="fade-up">
+            <div class="product-card">
+              <img src="Assests/images/p-4.jpg" alt="" />
+              <h6>Blueberry (Indian)</h6>
+              <p class="price">₹224</p>
+              <a href="cart.html" class="add-btn">Add</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="pluckk-footer">
+      <div class="container">
+        <div class="row gy-4">
+          <div class="col-lg-3 col-md-6">
+            <h2 class="logo">pluckk</h2>
+            <p class="footer-text">
+              It's time to #EatGoodDoGreat.<br />
+              Better Fruits & Vegetables starts with Pluckk. Sign up today to
+              enjoy the Pluckk experience
+            </p>
+          </div>
+
+          <div class="col-lg-3 col-md-6">
+            <h6 class="footer-title">Connect with us</h6>
+            <p>SAFresh Technology Pvt Ltd</p>
+
+            <p>For business-related enquiries</p>
+            <p><i class="bi bi-envelope"></i> partnerships@pluckk.in</p>
+            <p><i class="bi bi-envelope"></i> investor.relations@pluckk.in</p>
+            <p><i class="bi bi-envelope"></i> publicrelations@pluckk.in</p>
+
+            <p>For careers</p>
+            <p><i class="bi bi-envelope"></i> careers@pluckk.in</p>
+          </div>
+
+          <div class="col-lg-2 col-md-6">
+            <h6 class="footer-title">Information</h6>
+            <ul class="footer-links">
+              <li><a href="#">Pluckk Plus Membership</a></li>
+              <li><a href="#">Gift Cards</a></li>
+              <li><a href="#">Our Team</a></li>
+              <li><a href="#">About Us</a></li>
+              <li><a href="#">Pluckk In News</a></li>
+              <li><a href="#">Farm to Door in 24 hours</a></li>
+              <li><a href="#">Naturally Grown</a></li>
+              <li><a href="#">Why Ozone – Wash</a></li>
+            </ul>
+          </div>
+
+          <div class="col-lg-2 col-md-6">
+            <h6 class="footer-title">Shop</h6>
+            <ul class="footer-links">
+              <li><a href="#">Fruits</a></li>
+              <li><a href="#">Veggies</a></li>
+              <li><a href="#">Exotics</a></li>
+              <li><a href="#">Mangoes</a></li>
+              <li><a href="#">Cuts & Mixes</a></li>
+              <li><a href="#">Salads</a></li>
+              <li><a href="#">Beverages</a></li>
+              <li><a href="#">KOOK</a></li>
+              <li><a href="#">Dips & Chutney</a></li>
+            </ul>
+          </div>
+
+          <div class="col-lg-2 col-md-6">
+            <h6 class="footer-title">Your Account</h6>
+            <ul class="footer-links">
+              <li><a href="#">Your Account</a></li>
+              <li><a href="#">Order History</a></li>
+            </ul>
+          </div>
+
+          <div class="col-lg-3 col-md-6">
+            <h6 class="footer-title">Customer Service</h6>
+            <p>Contact Us</p>
+            <p><i class="bi bi-envelope"></i> customerfirst@pluckk.in</p>
+            <p><i class="bi bi-whatsapp"></i> WhatsApp: +91-8657537954</p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
+  </body>
+</html>
